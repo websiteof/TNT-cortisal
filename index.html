@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>TNT Low Cortisol Analyzer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>TNT Low Cortisol</h1>
+    <p class="subtitle">Cortisol Test Strip Analyzer</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>How it works</h2>
+      <ol class="flow">
+        <li>Upload an image of a cortisol test strip</li>
+        <li>System detects control & test lines</li>
+        <li>Calculate T/C ratio</li>
+        <li>Classify cortisol level</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>Upload Test Strip</h2>
+      <input type="file" />
+      <button>Analyze Strip</button>
+      <p class="hint">Upload an image to start analysis</p>
+    </section>
+
+    <section class="card">
+      <h2>Classification Chart</h2>
+      <table>
+        <tr><th>T/C Ratio</th><th>Level</th></tr>
+        <tr><td>&lt; 0.2</td><td>Very Low</td></tr>
+        <tr><td>0.2 – 0.4</td><td>Low</td></tr>
+        <tr><td>0.4 – 0.6</td><td>Normal</td></tr>
+        <tr><td>0.6 – 0.8</td><td>High</td></tr>
+        <tr><td>&gt; 0.8</td><td>Very High</td></tr>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Educational prototype only – not for medical diagnosis</p>
+  </footer>
+</body>
+</html>
